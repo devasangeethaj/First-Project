@@ -6,7 +6,6 @@ This document defines the normalized relational PostgreSQL schema for **WonderBl
 
 ## 1. Entity-Relationship (ER) Diagram
 
-Paste this Mermaid block into **mermaid.live**, Notion, Obsidian, or GitHub Markdown to view or export the diagram:
 
 ```mermaid
 erDiagram
